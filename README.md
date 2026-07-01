@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm minmodev
+You may also know me as rox.
 
-<!--
-**minmodev/minmodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web dev.
+Reverse engineer/modding enthusiast
 
-Here are some ideas to get you started:
+You’ll find repos here focused on:
+- Game analysis & experimentation
+- Mod frameworks and tools
+- Data analysis
+- Speedrunning utilities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+### Languages & Tools I Use
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,cs,python,html,css,sass,js,jquery,php,laravel,wordpress,react,mysql)](https://skillicons.dev)
+
+### Dev Tools & Platforms
+[![My Skills](https://skillicons.dev/icons?i=visualstudio,vscode,git,github,docker,figma)](https://skillicons.dev)
+
+---
